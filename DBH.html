@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" type="text/css" href="style.css">
+<title>CSS Template</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+a {
+  background-color: white;
+  color: black;
+  padding: 5px 10px;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 5px;
+}
+
+body {
+  font-family: Century Gothic, Oswald, monospace;
+}
+
+/* Style the header */
+header {
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+/* Create two columns/boxes that floats next to each other */
+nav {
+  float: left;
+  width: 30%;
+  height: 300px; /* only for demonstration, should be removed */
+  background: # ccc;
+  padding: 20px;
+}
+
+/* Style the list inside the menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+article {
+  float: left;
+  padding: 20px;
+  width: 70%;
+  background-color: #f1f1f1;
+  height: 400px; /* only for demonstration, should be removed */
+  background-image: url("Detroit_become_human.jpg");
+  background-size: auto 520px;
+}
+
+/* Clear floats after the columns */
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
+@media (max-width: 600px) {
+  nav, article {
+    width: 100%;
+    height: auto;
+  }
+}
+</style>
+</head>
+<body>
+
+<h2>Detroit: Become Human storytelling</h2>
+<p>Detroit: Become Human, developed by Quantic Dream, is one of the strongest examples of interactive cinematic storytelling in video games. Set in a future where androids serve humans, the game follows three android protagonists whose choices shape the story and determine multiple possible endings. Through realistic graphics, motion capture, voice acting, and film-like camera work, the game creates an experience that feels similar to watching a movie. Unlike traditional films, however, players have direct control over important decisions, making each playthrough unique and demonstrating how video games can combine cinematic storytelling with interactivity.
+</p>
+
+<article class="article">
+
+  </article>
+<section>
+  <nav>
+    <ul>
+      <li><a href="Example_Games.html">Back</a></li>
+    </ul>
+  </nav>
+ 
+</body>
+</html>

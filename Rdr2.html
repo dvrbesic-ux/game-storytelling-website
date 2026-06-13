@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" type="text/css" href="style.css">
+<title>CSS Template</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+a {
+  background-color: white;
+  color: black;
+  padding: 5px 10px;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 5px;
+}
+
+body {
+  font-family: Century Gothic, Oswald, monospace;
+}
+
+/* Style the header */
+header {
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+/* Create two columns/boxes that floats next to each other */
+nav {
+  float: left;
+  width: 30%;
+  height: 300px; /* only for demonstration, should be removed */
+  background: # ccc;
+  padding: 20px;
+}
+
+/* Style the list inside the menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+article {
+  float: left;
+  padding: 20px;
+  width: 70%;
+  background-color: #f1f1f1;
+  height: 400px; /* only for demonstration, should be removed */
+  background-image: url("Rdr22.jpg");
+  background-size: auto 520px;
+}
+
+/* Clear floats after the columns */
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
+@media (max-width: 600px) {
+  nav, article {
+    width: 100%;
+    height: auto;
+  }
+}
+</style>
+</head>
+<body>
+
+<h2>Red Dead Redemption 2 storytelling</h2>
+<p>Red Dead Redemption 2, developed by Rockstar Games, is an open-world action-adventure game known for its highly cinematic storytelling and realistic world design. The game follows Arthur Morgan and the Van der Linde gang as they struggle to survive in a changing world at the end of the Wild West era. It uses detailed motion capture, voice acting, and lifelike environments to create a movie-like experience. The game’s slow-paced narrative, emotional character development, and immersive cutscenes make it feel similar to a Western film, where players experience both gameplay and storytelling at the same time.</p>
+
+<article class="article">
+
+  </article>
+<section>
+  <nav>
+    <ul>
+      <li><a href="Example_Games.html">Back</a></li>
+    </ul>
+  </nav>
+ 
+</body>
+</html>

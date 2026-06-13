@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" type="text/css" href="style.css">
+<title>CSS Template</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+a {
+  background-color: white;
+  color: black;
+  padding: 5px 10px;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 5px;
+}
+
+body {
+  font-family: Century Gothic, Oswald, monospace;
+}
+
+/* Style the header */
+header {
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+/* Create two columns/boxes that floats next to each other */
+nav {
+  float: left;
+  width: 30%;
+  height: 300px; /* only for demonstration, should be removed */
+  background: # ccc;
+  padding: 20px;
+}
+
+/* Style the list inside the menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+article {
+  float: left;
+  padding: 20px;
+  width: 70%;
+  background-color: #f1f1f1;
+  height: 400px; /* only for demonstration, should be removed */
+  background-image: url("Interactive_story.jpg");
+  background-size: auto 500px;
+}
+
+/* Clear floats after the columns */
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
+@media (max-width: 600px) {
+  nav, article {
+    width: 100%;
+    height: auto;
+  }
+}
+</style>
+</head>
+<body>
+
+<h2>Interactive Storytelling vs Movies</h2>
+<p>Movies and video games both use storytelling to engage audiences, but they differ in how the story is experienced. Movies follow a fixed narrative where the audience watches events unfold in a predetermined order with no control over the outcome. In contrast, video games often use interactive storytelling, allowing players to make choices that can affect the narrative, character relationships, and endings. This creates a more personal and immersive experience because players become active participants in the story rather than passive viewers. Many modern games use branching narratives, where different decisions lead to different outcomes or story paths. Examples include Detroit: Become Human, where player choices heavily impact the storyline and character survival, and Baldur's Gate 3, which features multiple dialogue options, branching quests, and different endings based on player decisions.</p>
+
+<article class="article">
+
+  </article>
+<section>
+  <nav>
+    <ul>
+      <li><a href="index.html">Homepage</a></li><br/>
+      <li><a href="What_makes_games_cinematic.html">What makes Games Cinematic?</a></li><br/>
+      <li><a href="Example_Games.html">Storytelling Games Examples</a></li><br/>
+      <li><a href="Data_&_trend.html">Trends in Cinematic Storytelling Games</a></li><br/>
+      <li><a href="Why_it_matters.html">Why Storytelling Games Matters?</a></li><br/>
+    </ul>
+  </nav>
+ 
+</body>
+</html>
